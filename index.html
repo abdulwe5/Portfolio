@@ -109,8 +109,7 @@
     <section id="hero" class="hero section">
 
       <div class="background-elements">
-        <div class="bg-circle circle-1"></div>
-        <div class="bg-circle circle-2"></div>
+        <canvas id="canvas3d"></canvas>
       </div>
 
       <div class="hero-content">
@@ -122,10 +121,10 @@
               <div class="hero-text">
                 <h1>Snap<span class="accent-text">Folio</span></h1>
                 <h2>Abdul Nasim Shaikh</h2>
-                <p class="lead">I'm a <span class="typed"
+                <p class="lead">I<span class="typed"
                     data-typed-items="Network Engineer, Server Engineer, Cloud Solution Architect, Business Developer"></span>
                 </p>
-                <p class="description">Architecting resilient networks and servers with secure, scalable designs turning
+                <p class="description">Architect resilient networks and servers with secure, scalable designs turning
                   complex infrastructure into reliable, high‑availability systems that power business outcomes.</p>
 
                 <div class="hero-actions">
@@ -146,7 +145,7 @@
               <div class="hero-visual">
                 <div class="profile-container">
                   <div class="profile-background"></div>
-                  <img src="Portfolio_img2.jpg" alt="Alexander Chen" class="profile-image">
+                  <img src="black_hoodie.jpeg" alt="Alexander Chen" class="profile-image">
                 </div>
               </div>
             </div>
@@ -166,7 +165,7 @@
             <div class="profile-card">
               <div class="profile-header">
                 <div class="profile-image">
-                  <img src="Portfolio_img1.jpg" alt="Profile Image" class="img-fluid">
+                  <img src="Aws_event_photo.jpeg" alt="Profile Image" class="img-fluid">
                 </div>
                 <div class="profile-badge">
                   <i class="bi bi-check-circle-fill"></i>
@@ -205,7 +204,7 @@
               <div class="description">
                 <p>Solution architect and network/server engineer studying Computer Science and Business Studies at
                   Leiden University. AWS Certified Solutions Architect with SQL, Linux, and CCNA‑level networking
-                  skills—plus web scraping and automation freelancing that turns complex requirements into reliable,
+                  skills plus web scraping and automation freelancing that turns complex requirements into reliable,
                   scalable outcomes</p>
 
                 <p></p>
@@ -557,7 +556,7 @@
           <div class="col-lg-4">
             <div class="resume-side" data-aos="fade-right" data-aos-delay="100">
               <div class="profile-img mb-4">
-                <img src="Portfolio_img1.jpg" alt="Profile" class="img-fluid rounded">
+                <img src="Aws_event_photo.jpeg" alt="Profile" class="img-fluid rounded">
               </div>
 
               <h3>Professional Summary</h3>
@@ -723,7 +722,7 @@
                 </div>
                 <h4>Network and Server Engineer</h4>
                 <h5>2024 - 2025</h5>
-                <p class="company"><i class="bi bi-building"></i> OPTECH ENGINEERING PVT LTD</p>
+                <p class="company"><i class="bi bi-building"></i> SKETO INFOTECH PVT LTD</p>
                 <ul>
                   <li>Lead the architectural design and implementation of enterprise-scale applications</li>
                   <li>Mentor team of 12 developers and establish technical best practices</li>
@@ -735,7 +734,7 @@
               <div class="resume-item">
                 <h4>Lead Developer</h4>
                 <h5>2024 - 2025</h5>
-                <p class="company"><i class="bi bi-building"></i> SKETO Infotech </p>
+                <p class="company"><i class="bi bi-building"></i> SKETO INFOTECH PVT LTD </p>
                 <ul>
                   <li>Spearheaded development of company's flagship product </li>
                   <li>Implemented CI/CD pipeline reducing deployment time by 60%</li>
@@ -747,7 +746,7 @@
               <div class="resume-item">
                 <h4>Technical Trainer</h4>
                 <h5> 2024 - 2025</h5>
-                <p class="company"><i class="bi bi-building"></i> SKETO Infotech PVT LTD</p>
+                <p class="company"><i class="bi bi-building"></i> SKETO INFOTECH PVT LTD</p>
                 <ul>
                   <li>Lead the architectural design and implementation of enterprise-scale applications</li>
                   <li>Mentor team of 12 developers and establish technical best practices</li>
@@ -1159,6 +1158,17 @@
 
   <!-- Main JS File -->
   <script src="main.js"></script>
+
+  <script src="main.js"></script>
+
+  <!-- Add your Spline script here -->
+  <script type="module">
+    import { Application } from 'https://unpkg.com/@splinetool/runtime/build/runtime.js';
+    const canvas = document.getElementById('canvas3d');
+    const app = new Application(canvas, { htmlContentMode: 'inline' });
+    app.load('./scene.splinecode');
+  </script>
+
 
 </body>
 
